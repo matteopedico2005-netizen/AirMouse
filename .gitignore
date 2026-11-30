@@ -1,6 +1,8 @@
 # Environnement virtuel Python
 .venv/
 
+# Le cache 
+__pycache__/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
