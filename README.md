@@ -70,7 +70,16 @@ python3 main.py
 
 Position your hand in front of the webcam and use the supported gestures to control the mouse.
 
-## How It Works
+## How to Control
+
+| Gesture | Action |
+| :--- | :--- |
+| ☝ **1 Finger (Index)** | Move Cursor |
+| 🤏 **Pinch (Index + Thumb)** | Left Click |
+| ✌ **2 Fingers (Vertical)** | Scroll Up / Down |
+|✊ **Palm** | Quit Application (Cmd+Q) |
+
+## How it works
 
 1. **Image capture** — OpenCV captures frames from the webcam.
 2. **Hand tracking** — MediaPipe detects the hand and identifies its landmarks.

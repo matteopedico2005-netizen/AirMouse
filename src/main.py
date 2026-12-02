@@ -1,6 +1,7 @@
 import cv2
 import mediapipe as mp
 
+from pathlib import Path
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 from fonctions import *
@@ -13,9 +14,10 @@ SCROLL_THRESHOLD = 0.015
 MARGIN = 10 # pixels
 
 # Configuration du modèle
+model_path = Path(__file__).resolve().parent.parent / "models" / "gesture_recognizer.task"
 options = vision.GestureRecognizerOptions(
     base_options=python.BaseOptions(
-        model_asset_path="../models/gesture_recognizer.task"
+        model_asset_path=str(model_path)
     ),
     running_mode=vision.RunningMode.VIDEO,
     num_hands=2
